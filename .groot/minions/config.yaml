@@ -1,0 +1,2 @@
+# The specs need no database or redis.
+sidecars: []
